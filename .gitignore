@@ -2,3 +2,6 @@ node_modules/
 package-lock.json
 .netlify/
 archive/
+
+# Process notes are private; they live in the private workspace config
+docs/process-notes.md
